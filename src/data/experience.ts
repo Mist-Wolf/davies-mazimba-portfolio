@@ -17,7 +17,7 @@ export const experience: ExperienceItem[] = [
   {
     company: "Nhima",
     role: "Nhima agent",
-    duration: "July 2026 – present",
+    duration: "July 2026 – October 2026",
     description: "Capturing and maintaining member information accurately in the system.",
     image: "/images/nhima.png"
   }
